@@ -1,4 +1,4 @@
-# 
+# Camtasia for PC | Camtasia for Windows smart Extension: real-time-preview & multi-cam-editing offers the most advanced Camtasia for PC | Camtasia for Windows extension, with
 
 
 
